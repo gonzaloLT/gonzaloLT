@@ -62,7 +62,7 @@ Herramienta de gestión con estructura jerárquica: Proyectos → Épicas → Hi
 
 ---
 
-### Centro Cultural DIFALCI
+### Centro Cultural DIFFALCI
 Sitio institucional completo para un centro cultural en producción, usado por alumnos, docentes y el equipo de gestión. Desarrollado desde cero con foco en performance, SEO y autonomía del cliente para gestionar el contenido.
 - Talleres con páginas dinámicas por slug, horarios, docentes con modal de contacto y galería propia
 - Blog de noticias con paginación y filtro por categoría, cuerpo enriquecido con Portable Text
