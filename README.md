@@ -44,6 +44,7 @@ Desarrollador Full Stack con más de un año de experiencia construyendo product
 
 ### ERP — El Estampadero
 Sistema de gestión completo para un taller de indumentaria. Reemplazó planillas manuales con un flujo digital de punta a punta: pedidos, producción, cobros y reportes financieros.
+
 - Control de pedidos estándar y "Egresados" con lógica de cuotas y tutores
 - Dashboard financiero en tiempo real con deuda por cliente y métodos de pago
 - Trazabilidad por etapas de producción con sistema de roles (RBAC)
@@ -51,10 +52,18 @@ Sistema de gestión completo para un taller de indumentaria. Reemplazó planilla
 
 **Stack:** React · Supabase
 
+**Demo:** [demo-sistema-indumentaria.netlify.app](https://demo-sistema-indumentaria.netlify.app/) · **Repo:** [el-estampadero](https://github.com/gonzaloLT/el-estampadero)
+
+ 
+> 🔐 **Acceso demo:** `admin@prueba.com` / `123456`
+
+> ⚠️ Versión demo con datos de prueba. El sistema productivo corre en entorno privado del cliente.
+
 ---
 
 ### Task Tracker — Gestión Ágil de Proyectos
 Herramienta de gestión con estructura jerárquica: Proyectos → Épicas → Historias de Usuario → Tareas.
+
 - API RESTful con autenticación JWT + bcrypt
 - Desplegado en producción: Vercel + Render + MongoDB Atlas
 
@@ -64,6 +73,7 @@ Herramienta de gestión con estructura jerárquica: Proyectos → Épicas → Hi
 
 ### Centro Cultural DIFFALCI
 Sitio institucional completo para un centro cultural en producción, usado por alumnos, docentes y el equipo de gestión. Desarrollado desde cero con foco en performance, SEO y autonomía del cliente para gestionar el contenido.
+
 - Talleres con páginas dinámicas por slug, horarios, docentes con modal de contacto y galería propia
 - Blog de noticias con paginación y filtro por categoría, cuerpo enriquecido con Portable Text
 - Galería general que recopila imágenes de todos los talleres
@@ -88,7 +98,6 @@ Sitio institucional completo para un centro cultural en producción, usado por a
 
 - **Python** — aplicado a scripting y desarrollo backend
 - **AI Engineering** — integración de LLMs, APIs de IA (OpenAI, etc.) y construcción de aplicaciones inteligentes
-- **Arquitectura de sistemas distribuidos**
 
 ---
 
