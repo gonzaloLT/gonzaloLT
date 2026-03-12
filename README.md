@@ -6,6 +6,8 @@ Desarrollador Full Stack con más de un año de experiencia construyendo product
 
 📍 Villa Mercedes, San Luis, Argentina — Disponible para trabajo remoto
 
+🌐 **Portafolio:** [gonzalobarroso.site](https://gonzalobarroso.site)
+
 ---
 
 ## 🛠 Stack Tecnológico
@@ -105,3 +107,4 @@ Sitio institucional completo para un centro cultural en producción, usado por a
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/gonzalo-barroso)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:gonzalobarroso12@gmail.com)
+[![Portafolio](https://img.shields.io/badge/Portafolio-2563EB?style=flat&logo=googlechrome&logoColor=white)](https://gonzalobarroso.site)
